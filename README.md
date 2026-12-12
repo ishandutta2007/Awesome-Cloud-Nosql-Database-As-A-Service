@@ -114,7 +114,7 @@ This repository tracks the modern Cloud NoSQL DBaaS ecosystem across two distinc
 
 
 
-> The global Cloud NoSQL Database-as-a-Service market exceeds **$19 billion+** in 2026 and is projected to surpass **$54 billion by 2033** (**16.1%+ CAGR**), propelled by AI RAG operational memory, serverless auto-scaling databases, and real-time multi-region applications. Hyperscale cloud databases (**Amazon DynamoDB**, **Azure Cosmos DB**, **Google Cloud Firestore**, **Amazon DocumentDB**) alongside independent multi-cloud leaders (**MongoDB Atlas**, **Couchbase Capella**, **DataStax Astra DB**, **ArangoDB**, **RavenDB Cloud**, **Fauna**) anchor commercial deployments, while open-source databases (**MongoDB**, **Apache Cassandra**, **ScyllaDB**, **SurrealDB**, **FerretDB**, **ArangoDB**, **Apache CouchDB**) empower teams to self-host sovereign NoSQL infrastructure.
+> The global Cloud NoSQL Database-as-a-Service market exceeds **$19 billion+** in 2026 and is projected to surpass **$54 billion by 2033** (**16.1%+ CAGR**), propelled by AI RAG operational memory, serverless auto-scaling databases, and real-time multi-region applications. The sector is **moderately concentrated** at the top—anchored by hyperscale cloud databases (**Amazon DynamoDB**, **Azure Cosmos DB**, **Google Cloud Firestore**, **Amazon DocumentDB**) and **MongoDB Atlas**—with a **fragmented** long tail of specialized multi-model, wide-column, and edge-sync platforms (**Couchbase Capella**, **DataStax Astra DB**, **ArangoDB**, **RavenDB Cloud**, **Fauna**), alongside open-source engines (**SurrealDB**, **MongoDB**, **RxDB**, **ScyllaDB**, **Apache Cassandra**, **FerretDB**, **Apache CouchDB**) for sovereign self-hosted infrastructure.
 
 
 
@@ -147,3 +147,34 @@ Below is a detailed comparison of commercial Cloud NoSQL Database-as-a-Service (
 | **[Couchbase Capella](https://couchbase.com)** | **~$1B+ Public Market Cap** (NASDAQ: BASE) | 🛋️ Memory-first distributed NoSQL DBaaS combining sub-millisecond key-value caching, JSON documents, SQL++ queries, Vector Search, and Mobile Sync. | Document (JSON), Memory-First Key-Value, SQL++, Full-Text & Vector Search, App Services Sync | **Pay-as-you-go** (Basic/Developer Pro from **~$0.22–$0.36/node-hr**; Enterprise custom-quoted) | **Permanent Free Tier**: Free forever operational cluster + **30-day free trial** with **$100 in credits** |
 
 | **[DataStax Astra DB](https://datastax.com)** | **~$1B+ Est. Scale** (IBM acquisition / $400M+ raised) | 🌌 Serverless, multi-cloud wide-column and AI vector database built on **Apache Cassandra** with zero-ops auto-scaling and Data API. | Wide-Column (Cassandra CQL), JSON Data API, JVector AI Search, Multi-Region Active-Active | **Pay-as-you-go** (Starts at **$0.085/1M reads**, **$0.38/1M writes**, **$0.25/GB-month** storage) | **Permanent Free Tier**: **$25/month in free usage credits** every month (~80 GB storage & 20M reads/writes) |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Data Model & Category | Description |
+|:---|:---|:---|
+| **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers) | Multi-Model (Document, Graph, Key-Value, Vector) | Scalable, distributed, collaborative, document-graph database for the realtime web, written in Rust. |
+| **[MongoDB](https://github.com/mongodb/mongo)** [![GitHub stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers) | Document (BSON/JSON) | The leading open-source NoSQL document database engineered for high availability, horizontal scaling, and developer agility. |
+| **[RxDB](https://github.com/pubkey/rxdb)** [![GitHub stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers) | Local-First / Reactive Document | Offline-first, reactive JavaScript/TypeScript NoSQL database for browsers, Node.js, Electron, and mobile apps. |
+| **[Dgraph](https://github.com/dgraph-io/dgraph)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/dgraph?style=social&color=white)](https://github.com/dgraph-io/dgraph/stargazers) | Distributed Graph & Vector | Native GraphQL distributed graph database with horizontal scalability, ACID transactions, and low-latency traversal. |
+| **[PouchDB](https://github.com/pouchdb/pouchdb)** [![GitHub stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers) | Local-First / Sync Document | Open-source JavaScript database inspired by Apache CouchDB that runs in browsers and syncs seamlessly offline-to-cloud. |
+| **[ScyllaDB](https://github.com/scylladb/scylladb)** [![GitHub stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers) | Wide-Column & DynamoDB-Compatible | Monstrously fast, low-latency C++ NoSQL database drop-in compatible with Apache Cassandra and Amazon DynamoDB APIs. |
+| **[ArangoDB](https://github.com/arangodb/arangodb)** [![GitHub stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers) | Multi-Model (Graph, Document, Key-Value) | Native multi-model NoSQL database combining graphs, JSON documents, and full-text search under a unified AQL query language. |
+| **[FerretDB](https://github.com/FerretDB/FerretDB)** [![GitHub stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers) | Document (MongoDB-Compatible) | Truly open-source (Apache 2.0) MongoDB alternative translating MongoDB wire protocol queries to PostgreSQL/DocumentDB. |
+| **[Apache Cassandra](https://github.com/apache/cassandra)** [![GitHub stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers) | Wide-Column | Proven, masterless, linearly scalable distributed NoSQL database built for multi-region active-active high availability. |
+| **[Apache CouchDB](https://github.com/apache/couchdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers) | Document (JSON) | Seamless multi-master sync, HTTP/JSON REST API document database designed for reliability and edge replication. |
+| **[RavenDB](https://github.com/ravendb/ravendb)** [![GitHub stars](https://img.shields.io/github/stars/ravendb/ravendb?style=social&color=white)](https://github.com/ravendb/ravendb/stargazers) | Multi-Model Document & Time-Series | High-performance ACID-compliant NoSQL document database with built-in full-text search, map-reduce, and distributed clustering. |
+| **[Aerospike](https://github.com/aerospike/aerospike-server)** [![GitHub stars](https://img.shields.io/github/stars/aerospike/aerospike-server?style=social&color=white)](https://github.com/aerospike/aerospike-server/stargazers) | Key-Value & Document | Real-time, flash-optimized distributed NoSQL database engineered for predictable sub-millisecond latency at petabyte scale. |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Feel free to open a pull request to add new Cloud NoSQL DBaaS platforms, update pricing/free-tier limits, or suggest open-source NoSQL database projects.
+
+---
+
+*Keywords: Cloud NoSQL DBaaS, Managed NoSQL Database, Serverless Document Database, Wide-Column Database, Key-Value Store, Multi-Model NoSQL, Open Source NoSQL Databases, DynamoDB Alternatives, MongoDB Atlas Alternatives.*
