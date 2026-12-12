@@ -1,27 +1,19 @@
-# Awesome-Cloud-Nosql-Database-As-A-Service
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Cloud NoSQL DBaaS Banner" width="100%" />
+</p>
 
-## Top Cloud NoSQL Database-as-a-Service Tools Ecosystem
+# 🚀 Awesome-Cloud-Nosql-Database-As-A-Service
 
-
+## ✨ Top Cloud NoSQL Database-as-a-Service Tools Ecosystem
 
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service?style=flat-square" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service?style=flat-square" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service?style=flat-square" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -168,6 +160,24 @@ Below is a detailed comparison of commercial Cloud NoSQL Database-as-a-Service (
 | **[Apache CouchDB](https://github.com/apache/couchdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers) | Document (JSON) | Seamless multi-master sync, HTTP/JSON REST API document database designed for reliability and edge replication. |
 | **[RavenDB](https://github.com/ravendb/ravendb)** [![GitHub stars](https://img.shields.io/github/stars/ravendb/ravendb?style=social&color=white)](https://github.com/ravendb/ravendb/stargazers) | Multi-Model Document & Time-Series | High-performance ACID-compliant NoSQL document database with built-in full-text search, map-reduce, and distributed clustering. |
 | **[Aerospike](https://github.com/aerospike/aerospike-server)** [![GitHub stars](https://img.shields.io/github/stars/aerospike/aerospike-server?style=social&color=white)](https://github.com/aerospike/aerospike-server/stargazers) | Key-Value & Document | Real-time, flash-optimized distributed NoSQL database engineered for predictable sub-millisecond latency at petabyte scale. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Nosql-Database-As-A-Service&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud NoSQL DBaaS**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute improvements
+- 📢 **Share** it with your team and the developer community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and updates!
 
 ---
 
